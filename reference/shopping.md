@@ -12,7 +12,8 @@
 ## Dietary Defaults (Gluten-Free)
 - **Pasta:** Default to Barilla gluten-free pasta; everyone eats it.
 - **Bread:** Default to GF Baguettes, Sourdough, or Flatbreads.
-- **Grains:** Use Quinoa, Sorghum, or Rice.
+- **Grains:** Use brown rice, wild rice, or sorghum. No quinoa.
+- **Oil:** Olive oil. No avocado oil.
 
 ## Ingredient Specifics
 How we like to buy specific items (for example, cauliflower as a 2 lb family pack of pre-cut florets, and large orange

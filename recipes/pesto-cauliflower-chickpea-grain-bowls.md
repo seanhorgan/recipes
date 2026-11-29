@@ -10,7 +10,7 @@ tags: [bowl]
 *A high-fiber, assembly-style bowl using the twins' favorite roasted veggies and pesto.*
 
 ## Ingredients
-- 2 cups cooked quinoa or sorghum
+- 2 cups cooked brown rice or sorghum
 - 1 head cauliflower, cut into small florets
 - 1 can chickpeas, rinsed
 - 1/2 cup GF pesto
@@ -20,7 +20,7 @@ tags: [bowl]
 
 ## Sunday Prep
 1. Toss the cauliflower and chickpeas with olive oil and salt. Roast at 400°F for 20 mins until crispy. Refrigerate.
-2. Cook the quinoa or sorghum. Refrigerate.
+2. Cook the brown rice or sorghum. Refrigerate.
 
 ## Weeknight
 1. Warm the pre-cooked grains.

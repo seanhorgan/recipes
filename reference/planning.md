@@ -16,6 +16,8 @@
     - Increase cheese portions (Parmesan/Ricotta) or add a side of Greek yogurt-based sauce.
 - **Scaling:** If a meal seems "light," suggest a high-protein side or snack (e.g., hard-boiled eggs, edamame) for the kids specifically. Record it in the recipe's `## Kid Boost`.
 - **Healthy defaults:** Avoid too much fat, sugar, and processed ingredients.
+- **Grains and oil:** Use brown rice or wild rice (sorghum is fine too), never quinoa. Cook with olive oil, never
+  avocado oil. Convert both when adding or importing recipes.
 
 ## Scheduling & Prep
 - **Bake fish, don't pan-sear:** pan-searing makes a mess that takes time to clean. Cook fish in the oven (baked or
@@ -35,7 +37,7 @@
 - **Don't repeat last week's protein:** Don't plan a seafood, meat, or poultry `key` ingredient (shrimp, salmon, cod,
   chicken...) that was on the previous week's plan.
 - **Same base counts as a repeat:** Two dinners built on the same base (for example red lentil soup and red lentil
-  pasta, or two quinoa bowls) count as a repeat even when their `key` ingredients differ. Read each dinner's full
+  pasta, or two brown rice bowls) count as a repeat even when their `key` ingredients differ. Read each dinner's full
   ingredient list, not just its keys.
 - **Mix proteins:** Aim for a mix across the week, for example 2 fish/seafood, 2 plant, and at most 1 poultry.
   *(Proposed default; adjust as needed.)*

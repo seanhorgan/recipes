@@ -10,7 +10,7 @@ tags: [baked]
 ## Ingredients
 - 4 bell peppers, halved lengthwise and seeded
 - 1 lb ground turkey
-- 1 cup cooked quinoa (from 1/3 cup dry)
+- 1 cup cooked brown rice (from 1/3 cup dry)
 - 1 cup tomato sauce (one 8 oz can)
 - 1 tsp dried oregano
 - 1 tbsp olive oil
@@ -18,8 +18,8 @@ tags: [baked]
 - 1/4 tsp black pepper
 
 ## Sunday Prep
-1. Cook the quinoa: rinse 1/3 cup quinoa, bring to a boil with 2/3 cup water, cover, and simmer on low 15 mins. Rest 5 mins covered, then fluff (makes about 1 cup).
-2. Make the filling: heat 1 tbsp olive oil in a large skillet over medium-high heat. Add 1 lb ground turkey, 1 tsp dried oregano, 1/2 tsp salt, and 1/4 tsp pepper. Break into small crumbles and cook 6–7 mins until no pink remains. Off the heat, stir in the quinoa and 1 cup tomato sauce.
+1. Cook the brown rice: rinse 1/3 cup brown rice, bring to a boil with 3/4 cup water, cover, and simmer on low 40–45 mins. Rest 10 mins covered, then fluff (makes about 1 cup).
+2. Make the filling: heat 1 tbsp olive oil in a large skillet over medium-high heat. Add 1 lb ground turkey, 1 tsp dried oregano, 1/2 tsp salt, and 1/4 tsp pepper. Break into small crumbles and cook 6–7 mins until no pink remains. Off the heat, stir in the brown rice and 1 cup tomato sauce.
 3. Stuff the peppers: halve 4 bell peppers lengthwise through the stem and pull out the seeds and ribs. Set them cut-side up in a 9x13-inch baking dish and fill each half with about 1/2 cup filling. Cover with foil and refrigerate.
 
 ## Weeknight

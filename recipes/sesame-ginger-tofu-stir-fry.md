@@ -11,7 +11,7 @@ tags: [stir-fry]
 - 2 blocks (14 oz) extra-firm tofu, pressed and cut into 3/4-inch cubes
 - 2 tbsp cornstarch
 - 1/4 tsp salt
-- 2 tbsp avocado oil, divided
+- 2 tbsp olive oil, divided
 - 3 cups broccoli florets
 - 1 red bell pepper, thinly sliced
 - 2 cups sugar snap peas
@@ -32,6 +32,6 @@ tags: [stir-fry]
 ## Weeknight
 1. Bring a large pot of water to a boil. Cook the rice noodles according to the package (usually 4–6 mins), drain, rinse under cold water so they don't stick, and set aside.
 2. Meanwhile, pat the tofu dry and toss it in a bowl with the cornstarch and salt until evenly coated.
-3. Heat 1 tbsp avocado oil in a large nonstick skillet or wok over medium-high heat. Add the tofu in one layer and cook 6–8 mins, turning every 2 mins, until golden and crispy on all sides. Move it to a plate.
+3. Heat 1 tbsp olive oil in a large nonstick skillet or wok over medium-high heat. Add the tofu in one layer and cook 6–8 mins, turning every 2 mins, until golden and crispy on all sides. Move it to a plate.
 4. Add the remaining 1 tbsp oil. Stir-fry the broccoli, bell pepper, and snap peas for 4–5 mins until bright and tender-crisp. Add 2 tbsp water if the pan gets dry.
 5. Shake the sauce. Return the tofu and noodles to the pan, pour the sauce over everything, and toss gently with tongs for 2 mins until hot and coated. Serve immediately.

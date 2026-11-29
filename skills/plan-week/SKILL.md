@@ -59,7 +59,7 @@ list with last-cooked dates, using the first option that works for you:
 - Apply the family's cooking rules to each recipe as written: bake fish rather than pan-searing it (`planning.md`), and
   add a note under the day when a recipe's steps say otherwise.
 - When the person asks for something specific (simpler dinners, less prep), favor the recipes that best fit it.
-  Count prep shared between dinners only once, such as one batch of quinoa for two nights.
+  Count prep shared between dinners only once, such as one batch of brown rice for two nights.
 
 **The recipes that are left can't make a good week?** For example, when the favorites are all recent, or the rules
 leave only one fish dinner. Don't settle for a weak plan. Suggest one or two new recipes that fit the rules (a dinner the
@@ -89,7 +89,7 @@ npm run plan -- new 2026-10-05 mon=lemon-dill-salmon-asparagus:Ali tue=red-lenti
 - Name the file for the week's Monday, in that Monday's month folder, e.g. `2026/October/2026-10-05.md`.
 - One heading per night: `## Monday: [Recipe Title](../../recipes/<slug>.md)`, with `Cook: Name` under it if known.
 - `## Sunday Prep`: each recipe's `## Sunday Prep` steps as `- [ ] <step> (<Recipe Title>)`, in dinner order.
-  Steps that are the same apart from wording like a trailing "Refrigerate." (for example "Cook the quinoa") go on
+  Steps that are the same apart from wording like a trailing "Refrigerate." (for example "Cook the brown rice") go on
   one line naming every recipe; the validator warns about duplicates. Add
   `- [ ] Make the <Sauce>: <its ingredient lines, separated by "; "> (for <Recipe>)` for each linked sauce.
 - `## Shopping List`: follow [`reference/shopping.md`](../../reference/shopping.md). Include linked sauces' ingredients

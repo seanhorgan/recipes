@@ -12,7 +12,7 @@ weeknight_minutes: 20
 - ground ginger
 - 1 can coconut milk
 - 1 head cauliflower, chopped
-- cooked quinoa or sorghum
+- cooked brown rice or sorghum
 
 ## Sunday Prep
 1. Simmer the red lentils with turmeric and ginger for 15 mins until mash-like. Refrigerate.

@@ -98,8 +98,8 @@ potatoes", match too). When a recipe uses a new ingredient, add a row here. The 
 | Corn tortillas | Bakery | | | La Banderita Corn Tortillas, White (16 oz) | |
 | Corn tostada shells | Bakery | | | | tostada shells |
 | Flour tortillas | Bakery | | | Mission Super Soft Flour Tortillas, Soft Taco (10 ct) | tortillas |
-| Quinoa | Grains & Pasta | | | Bob's Red Mill Quinoa, Organic, Whole Grain (26 oz) | |
 | Brown rice | Grains & Pasta | | | Wegmans Organic Long Grain Brown Rice (32 oz) | |
+| Wild rice | Grains & Pasta | | | | |
 | Instant rice | Grains & Pasta | | Instant or microwavable pouch rice | | pouch rice |
 | Sorghum | Grains & Pasta | | | | |
 | GF pasta | Grains & Pasta | | | Barilla Gluten Free Penne Pasta (12 oz) | GF fusilli, GF penne |
@@ -137,7 +137,6 @@ potatoes", match too). When a recipe uses a new ingredient, add a row here. The 
 | Pumpkin seeds | Pantry | | | Stony Brook Pepitas (3 oz) | pepitas |
 | Walnuts | Pantry | | | Wegmans Chopped Walnuts (8 oz) | |
 | Olive oil | Pantry | staple | | Wegmans Italian Classics Italian Extra Virgin Olive Oil (33.8 fl oz) | extra virgin olive oil |
-| Avocado oil | Pantry | staple | | | |
 | Toasted sesame oil | Pantry | staple | | Wegmans Toasted Sesame Oil (5 fl oz) | sesame oil |
 | Rice vinegar | Pantry | staple | | | |
 | Tamari | Pantry | staple | | Kikkoman Soy Sauce, Gluten Free, Tamari (10 fl oz) | GF soy sauce |

@@ -24,7 +24,7 @@ AI agent). The file format is in [`reference/schema.md`](../../reference/schema.
      not "Toss the potatoes with the oil"). The plan copies these steps into its checklist, so they should work
      without the recipe open.
    - Shared sauces live in `sauces/` and are linked from the ingredient list.
-   - Apply [`reference/planning.md`](../../reference/planning.md): gluten-free by default, no mushrooms, fish baked
+   - Apply [`reference/planning.md`](../../reference/planning.md): gluten-free by default, no mushrooms, brown or wild rice instead of quinoa, olive oil instead of avocado oil, fish baked
      rather than pan-seared, and a `## Kid Boost` if the meal is light on protein.
 3. **Add any new ingredients** to [`reference/ingredients.md`](../../reference/ingredients.md), with aisle, kind, and
    how to buy it.

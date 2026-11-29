@@ -5,10 +5,10 @@ prep_minutes: 25
 weeknight_minutes: 10
 tags: [bowl]
 ---
-# Mediterranean Quinoa Power Bowls
+# Mediterranean Brown Rice Power Bowls
 
 ## Ingredients
-- 2 cups cooked quinoa
+- 2 cups cooked brown rice
 - 1 can chickpeas, rinsed
 - 1 cucumber, diced
 - 1 cup cherry tomatoes, halved
@@ -19,10 +19,10 @@ tags: [bowl]
 - honey
 
 ## Sunday Prep
-1. Cook the quinoa. Refrigerate.
+1. Cook the brown rice. Refrigerate.
 2. Dice the cucumber and halve the tomatoes.
 3. Shake olive oil, lemon juice, and a little honey together in a jar for the dressing.
 
 ## Weeknight
-1. Toss the quinoa and chickpeas with the vegetables and olives.
+1. Toss the brown rice and chickpeas with the vegetables and olives.
 2. Top with feta and the dressing.

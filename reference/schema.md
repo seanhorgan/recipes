@@ -135,7 +135,7 @@ Cook: Ali
 
 ## Sunday Prep
 - [ ] Press and cube tofu (Tofu Stir-Fry) — Sean
-- [x] Cook quinoa (Taco Bowls)
+- [x] Cook brown rice (Taco Bowls)
 
 ## Shopping List
 ### Produce
