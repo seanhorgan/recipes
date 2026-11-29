@@ -159,6 +159,7 @@ potatoes", match too). When a recipe uses a new ingredient, add a row here. The 
 | Dried thyme | Spices & Condiments | staple | | | thyme |
 | Smoked paprika | Spices & Condiments | staple | | | |
 | Red pepper flakes | Spices & Condiments | staple | | | |
+| Cinnamon | Spices & Condiments | staple | | | ground cinnamon |
 | Shawarma spice blend | Spices & Condiments | | | | |
 | GF taco seasoning | Spices & Condiments | | | Siete Mild Taco Seasoning | taco seasoning |
 | Curry powder | Spices & Condiments | | | Wegmans Organic Seasoning, Powder, Curry | yellow curry powder |
