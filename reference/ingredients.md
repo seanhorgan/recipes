@@ -8,7 +8,7 @@ potatoes", match too). When a recipe uses a new ingredient, add a row here. The 
   Canned & Jarred, Pantry, Spices & Condiments.
 - **Kind:**
   - `key` means the ingredient defines a dish. The planner warns when a week repeats it.
-  - `staple` means we always have it at home, so it stays off the shopping list. The app shows it under "check the pantry".
+  - `staple` means we always have it at home, so it is not bought by default. The shopping list shows it under "Pantry Staples" to check at home.
   - Blank means an ordinary ingredient.
 - **Buy as:** what to put in the Instacart cart, if it differs from the name.
 - **Instacart product:** the exact product the family usually buys at Wegmans on Instacart, with its package size.

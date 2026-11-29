@@ -22,6 +22,9 @@ export interface ChecklistItem {
   line: number;
 }
 
+/** Heading of the shopping list's last group: staples to check at home, not to buy. */
+export const PANTRY_HEADING = 'Pantry Staples';
+
 export interface ShoppingGroup {
   aisle: string;
   items: ChecklistItem[];

@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from 'react';
 import { repo, history, todayIso } from '../data.ts';
 import { edit, useSync } from '../sync.ts';
-import { updateChecklistItem, type ChecklistItem, type Plan } from '../lib/plan.ts';
+import { PANTRY_HEADING, updateChecklistItem, type ChecklistItem, type Plan } from '../lib/plan.ts';
 import { formatLong } from '../lib/dates.ts';
 import { PROTEINS } from '../lib/recipe.ts';
 import { varietyReport } from '../lib/variety.ts';
@@ -56,7 +56,9 @@ function VarietyCheck({ plan }: { plan: Plan }) {
 export function PlanView({ plan, heading }: { plan: Plan; heading?: string }) {
   const today = todayIso();
   const prepDone = plan.sundayPrep.filter((i) => i.done).length;
-  const shopItems = plan.shopping.flatMap((g) => g.items);
+  const shopGroups = plan.shopping.filter((g) => g.aisle !== PANTRY_HEADING);
+  const pantry = plan.shopping.find((g) => g.aisle === PANTRY_HEADING);
+  const shopItems = shopGroups.flatMap((g) => g.items);
   const shopDone = shopItems.filter((i) => i.done).length;
 
   return (
@@ -107,12 +109,19 @@ export function PlanView({ plan, heading }: { plan: Plan; heading?: string }) {
         <Section title={`Shopping list · ${shopDone}/${shopItems.length} checked`}>
           <CopyForInstacart plan={plan} />
           <p className="muted small">Already have something at home? Check it off so it's not copied.</p>
-          {plan.shopping.map((g) => (
+          {shopGroups.map((g) => (
             <div key={g.aisle}>
-              {(plan.shopping.length > 1 || g.aisle !== 'Other') && <h3>{g.aisle}</h3>}
+              {(shopGroups.length > 1 || g.aisle !== 'Other') && <h3>{g.aisle}</h3>}
               <Checklist plan={plan} section="Shopping List" items={g.items} />
             </div>
           ))}
+        </Section>
+      )}
+
+      {pantry && pantry.items.length > 0 && (
+        <Section title={`Pantry staples · ${pantry.items.filter((i) => i.done).length}/${pantry.items.length} checked`}>
+          <p className="muted small">Not on the shopping list. Check each one is at home; add any you're out of to the cart.</p>
+          <Checklist plan={plan} section="Shopping List" items={pantry.items} />
         </Section>
       )}
 
@@ -167,7 +176,7 @@ function Checklist({ plan, section, items }: { plan: Plan; section: 'Sunday Prep
 function CopyForInstacart({ plan }: { plan: Plan }) {
   const [copied, setCopied] = useState<string | null>(null);
   const copy = async () => {
-    const lines = plan.shopping.flatMap((g) => g.items.filter((i) => !i.done).map((i) => i.text.replace(' · ', ' — ')));
+    const lines = plan.shopping.filter((g) => g.aisle !== PANTRY_HEADING).flatMap((g) => g.items.filter((i) => !i.done).map((i) => i.text.replace(' · ', ' — ')));
     try {
       await navigator.clipboard.writeText(lines.join('\n'));
       setCopied(`Copied ${lines.length} item${lines.length === 1 ? '' : 's'}`);

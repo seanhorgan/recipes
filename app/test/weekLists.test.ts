@@ -53,6 +53,8 @@ test('writing lists keeps the days and preserves checked items', () => {
   assert.match(out, /- \[x\] Lemon \(3\) — Sean/);
   assert.match(out, /- \[ \] Cook the quinoa\. \(Bowls, Salmon\)/);
   assert.equal(out.match(/## Shopping List/g)!.length, 1);
+  assert.match(out, /### Pantry Staples\n\*Already at home: check each one is there\.\*\n- \[ \] Olive oil\n$/);
+  assert.equal(parsePlan('2026/October/2026-10-05.md', out).plan.shopping.at(-1)!.aisle, 'Pantry Staples');
   const again = loadRepo(new Map([...files(), ['2026/October/2026-10-05.md', out]]));
   assert.deepEqual(again.issues.filter((i) => i.level === 'error'), []);
 });

@@ -6,7 +6,8 @@
 - **Quantity Merging:** Combine quantities (e.g., "Arugula (2 bags)" + "Arugula (1 bag)" = "Arugula (3 bags)").
 - **Sauces:** For a linked sauce, add its ingredients to the list.
 - **Grouping:** Group the list by aisle under `### Aisle` headings, in the aisle order from `ingredients.md`.
-- **Pantry staples** (Kind `staple` in `ingredients.md`) stay off the list; note them under "check the pantry" instead.
+- **Pantry staples** (Kind `staple` in `ingredients.md`) aren't bought by default. They go last, as checklist items
+  under their own `### Pantry Staples` heading (water left out), so the family can check each one is at home.
 
 ## Dietary Defaults (Gluten-Free)
 - **Pasta:** Default to Barilla gluten-free pasta; everyone eats it.
@@ -23,4 +24,4 @@ The family shops at Wegmans on Instacart. For each item on a week's shopping lis
 buys, with its package size. Buy enough packages to cover the listed quantity. If an item has no product listed, or
 the product is out of stock, pick one that fits the ingredient name and **Buy as** (gluten-free where a dish is shared
 with Ali). When the family's orders and a note here disagree, go with the orders.
-Pantry staples stay out of the cart unless someone says they're running low.
+Pantry staples (the `### Pantry Staples` group) stay out of the cart unless someone says they're running low.

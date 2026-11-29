@@ -2,14 +2,14 @@
 // following reference/shopping.md, and writes them into a plan file.
 import { AISLES, formatQuantity, matchIngredient, type Catalog, type CatalogEntry, type Ingredient } from './ingredients.ts';
 import { parseDocument, relativeLink, resolveLink } from './markdown.ts';
-import { parseChecklistItem, formatChecklistItem, parsePlan, prepStepKey, type Plan } from './plan.ts';
+import { parseChecklistItem, formatChecklistItem, parsePlan, prepStepKey, PANTRY_HEADING, type Plan } from './plan.ts';
 import { DAYS, formatLong, planPath } from './dates.ts';
 import type { Recipe } from './recipe.ts';
 
 export interface WeekLists {
   sundayPrep: string[];
   shopping: { aisle: string; items: string[] }[];
-  /** Staples the week uses; not on the list, but worth a pantry check. */
+  /** Staples the week uses (water aside); not bought, but listed under "Pantry Staples" to check at home. */
   pantry: string[];
 }
 
@@ -105,7 +105,7 @@ export function buildWeekLists(
   const byAisle = new Map<string, string[]>();
   for (const t of [...tallies.values()].sort((a, b) => a.name.localeCompare(b.name))) {
     if (t.entry?.kind === 'staple') {
-      pantry.push(t.name);
+      if (t.name.toLowerCase() !== 'water') pantry.push(t.name);
       continue;
     }
     const amounts = [...t.amounts].map(([unit, [min, max]]) => formatQuantity({ min, max }, unit || null));
@@ -140,7 +140,9 @@ export function writeWeekLists(planText: string, lists: WeekLists, previousText:
   const prep = ['## Sunday Prep', ...lists.sundayPrep.map(item)];
   const shopping = ['## Shopping List'];
   for (const g of lists.shopping) shopping.push(`### ${g.aisle}`, ...g.items.map(item));
-  if (lists.pantry.length) shopping.push('', `*Check the pantry: ${lists.pantry.join(', ')}.*`);
+  if (lists.pantry.length) {
+    shopping.push(`### ${PANTRY_HEADING}`, '*Already at home: check each one is there.*', ...lists.pantry.map(item));
+  }
 
   // Drop the old generated sections, keep everything else (title, days, notes) as written.
   const doc = parseDocument(planText);

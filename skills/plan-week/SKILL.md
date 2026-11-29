@@ -94,8 +94,8 @@ npm run plan -- new 2026-10-05 mon=lemon-dill-salmon-asparagus:Ali tue=red-lenti
   `- [ ] Make the <Sauce>: <its ingredient lines, separated by "; "> (for <Recipe>)` for each linked sauce.
 - `## Shopping List`: follow [`reference/shopping.md`](../../reference/shopping.md). Include linked sauces' ingredients
   and merge duplicates, adding up the quantities. Group under `### Aisle` headings in the aisle order of
-  [`reference/ingredients.md`](../../reference/ingredients.md), and use its "Buy as" text. Leave pantry staples off
-  the list, and end with `*Check the pantry: ...*`.
+  [`reference/ingredients.md`](../../reference/ingredients.md), and use its "Buy as" text. End with a
+  `### Pantry Staples` group listing the week's staples as checklist items (not bought; for checking at home).
 
 ## 5. Validate
 
