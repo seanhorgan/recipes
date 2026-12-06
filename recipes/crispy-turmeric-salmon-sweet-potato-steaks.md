@@ -10,21 +10,23 @@ tags: [sheet-pan]
 *High-protein, anti-inflammatory meal with complex carbs.*
 
 ## Ingredients
-- 1.5 lb salmon fillets
-- 5 large sweet potatoes, cubed (1 per person + 1 extra for growth stage)
-- 1 bag spinach
+- 1.5 lb salmon fillets, cut into 4 portions
+- 5 large sweet potatoes, peeled and cut into 1-inch cubes (1 per person + 1 extra for growth stage)
+- 5 oz spinach
 - 1 tsp turmeric
-- olive oil
-- salt and pepper
+- 3 tbsp olive oil, divided
+- 1 tsp salt, divided
+- 1/4 tsp black pepper
 
 ## Sunday Prep
-1. Peel and cube the sweet potatoes; toss with oil and salt and roast at 400°F for 25 mins. Refrigerate.
+1. Heat the oven to 400°F. Peel 5 large sweet potatoes and cut them into 1-inch cubes. Toss on a large lined sheet pan with 2 tbsp olive oil and 1/2 tsp salt, spread in one layer, and roast 25 mins, stirring once halfway, until just tender. Cool and refrigerate.
 
 ## Weeknight
-1. Heat the oven to 425°F. Rub the salmon with olive oil, turmeric, and salt.
-2. Put the salmon skin-side down on a lined sheet pan and spread the pre-roasted sweet potatoes around it.
-3. Bake 12–15 mins, until the salmon flakes easily and the sweet potatoes are hot and crisp at the edges.
-4. Pile the spinach onto the hot pan for the last 2 mins to wilt, or serve it raw as a bed under the salmon.
+1. Heat the oven to 425°F. Line a large rimmed sheet pan with parchment.
+2. Pat the 1.5 lb salmon dry and rub it all over with 1 tbsp olive oil, 1 tsp turmeric, 1/2 tsp salt, and 1/4 tsp pepper.
+3. Put the salmon skin-side down in the middle of the pan and spread the pre-roasted sweet potatoes around it in one layer.
+4. Bake 12–15 mins, until the salmon flakes easily (145°F inside) and the sweet potatoes are hot and crisp at the edges.
+5. Pile the 5 oz spinach onto the hot pan for the last 2 mins to wilt, or serve it raw as a bed under the salmon.
 
 ## Ratings
 - 2026-09-28 ★★★★★ Tumeric flavor was amazing.

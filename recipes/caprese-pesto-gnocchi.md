@@ -12,16 +12,17 @@ tags: [pasta]
 ## Ingredients
 - 2 packages potato gnocchi, shelf-stable (about 16 oz each)
 - 1/2 cup basil pesto
-- 1 pint cherry tomatoes, halved
-- 1 package fresh mozzarella pearls, drained
+- 2 cups cherry tomatoes, halved (1 pint)
+- 1 package fresh mozzarella pearls, drained (8 oz)
+- 1 tbsp salt, for the pasta water
 
 ## Sunday Prep
-1. Halve 1 pint cherry tomatoes. Refrigerate.
+1. Halve 1 pint (about 2 cups) cherry tomatoes. Refrigerate in a covered container.
 
 ## Weeknight
-1. Bring a large pot of salted water to a boil. Cook the gnocchi per the package (usually 2–3 mins, until they float).
-2. Drain well, reserving a couple of tablespoons of cooking water if needed.
-3. Return the warm gnocchi to the pot. Toss right away with the pesto, tomatoes, and mozzarella until the cheese softens slightly.
+1. Bring 4 quarts water and 1 tbsp salt to a boil in a large pot. Cook the 2 packages gnocchi per the package (usually 2–3 mins, until they float).
+2. Scoop out 1/4 cup of the cooking water, then drain the gnocchi well.
+3. Return the warm gnocchi to the pot off the heat. Toss right away with 1/2 cup pesto, the 2 cups halved tomatoes, and 8 oz drained mozzarella pearls until the cheese softens slightly. Add 1–2 tbsp of the cooking water if it looks dry.
 4. Serve immediately.
 
 ## Kid Boost
