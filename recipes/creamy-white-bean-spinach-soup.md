@@ -38,3 +38,6 @@ tags: [soup]
 
 ## Notes
 - The whole soup can be made on Sunday; stir in the spinach when reheating.
+
+## Ratings
+- 2026-12-08 ★ poopy bum bum (not by will)
