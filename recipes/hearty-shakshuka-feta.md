@@ -22,3 +22,6 @@ tags: [skillet]
 1. Simmer the marinara sauce with the diced bell peppers and a pinch of cumin.
 2. Crack the eggs into the sauce; cover with a tight lid and cook on medium-low until the whites are set.
 3. Top with crumbled feta and serve with toasted GF bread.
+
+## Ratings
+- 2026-12-16 ★★★★ Needs a side salad or some greens
